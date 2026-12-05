@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "name": "Fernando Rovero",
+      "age": 48
+    },
+    {
+      "id": "USR-002",
+      "name": "Anhonier Saquera",
+      "age": 35
+    }
+  ],
+  "products": [
+    {
+      "id": "PRD-001",
+      "name": "Café de origen",
+      "description": "Café tostado y molido, presentación de 500 g.",
+      "price": 12.5,
+      "stock": 24
+    },
+    {
+      "id": "PRD-002",
+      "name": "Miel artesanal",
+      "description": "Miel natural de producción local, frasco de 350 g.",
+      "price": 9.75,
+      "stock": 18
+    },
+    {
+      "id": "PRD-003",
+      "name": "Té de hierbas",
+      "description": "Mezcla de hierbas aromáticas, caja de 20 unidades.",
+      "price": 6.4,
+      "stock": 5
+    },
+    {
+      "id": "PRD-004",
+      "name": "Chocolate oscuro",
+      "description": "Chocolate artesanal con 70 % de cacao, tableta de 100 g.",
+      "price": 4.25,
+      "stock": 0
+    }
+  ],
+  "sales": []
+}
